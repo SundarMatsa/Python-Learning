@@ -1,0 +1,7 @@
+{
+    "name": "Sundar",
+    "age": 25,
+    "role": "QA Automation Engineer",
+    "skills": ["Python", "Playwright", "TypeScript"],
+    "is_employed": true
+}

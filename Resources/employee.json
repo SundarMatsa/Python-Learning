@@ -1,0 +1,10 @@
+{
+    "name": "Sundar",
+    "age": 25,
+    "role": "QA Engineer",
+    "skills": [
+        "Python",
+        "Playwright",
+        "TypeScript"
+    ]
+}
