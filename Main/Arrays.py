@@ -42,3 +42,9 @@ a = math.sqrt(64)
 print(a)
 
 print(math.pi)
+
+
+### User input
+# print("Enter your name:")
+name = input("Enter your name:")
+print(f"Hello {name}")
