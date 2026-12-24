@@ -74,3 +74,57 @@ class Student(Employee):
 stu = Student("Leela", "Sai", 2024)
 stu.printname()
 print(stu.graduationyear)
+
+
+### polymorphism:
+# ex: len()
+
+### Encapsulation:
+# you can make properties private by using a double underscore __ prefix:
+
+class Vehicle:
+    def __init__(self, model, year):
+        self.__model = model
+        self.__year = year # private property
+
+    def set_model(self, model):
+        self.__model = model
+
+    def get_model(self):
+        return self.__model    
+
+    def set_year(self, year):
+        self.__year = year
+
+    def get_year(self):
+        return self.__year
+
+v1 = Vehicle("ford", 1980)
+# print(v1.model)
+print(v1.get_model())
+print(v1.get_year())
+v1.set_model("toyota")
+v1.set_year("2003")
+print(v1.get_model())
+print(v1.get_year()) 
+
+
+### Inner classes:
+
+class Outer:
+    def __init__(self):
+        self.name = "Outer Class"
+
+    class Inner:
+        def __init__(self):
+            self.name = "Inner Class"    
+
+        def display(self):
+            print("This is the inner class")
+
+outer = Outer()
+inner = outer.Inner() # outer to inner
+# inner = outer.Inner(outer) # inner to outer
+print(outer.name)
+print(inner.name)
+inner.display()
